@@ -1,0 +1,41 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 65,
+  "boxShadow": "none",
+  "defaultImage": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fvideo%2Fclip-3423068357-revenue-overview-bar-graph-chart-shows-revenues&psig=AOvVaw14_LHntGL71X4mU2I-5KxM&ust=1764219534751000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCKiovYmEj5EDFQAAAAAdAAAAABAE\n/",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "enableDownload": false,
+  "enableRotation": false,
+  "flexVerticalAlignment": "start",
+  "image": "https://www.shutterstock.com/shutterstock/videos/3423068357/thumb/10.jpg?ip=x480\n",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "yiycimkl21",
+  "leftColumn": 0,
+  "maxZoomLevel": 1,
+  "mobileBottomRow": 46,
+  "mobileLeftColumn": 25,
+  "mobileRightColumn": 37,
+  "mobileTopRow": 34,
+  "needsErrorInfo": false,
+  "objectFit": "cover",
+  "originalBottomRow": 65,
+  "originalTopRow": 30,
+  "parentColumnSpace": 7.4267578125,
+  "parentId": "tiuvc0ci5w",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "topRow": 30,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "ynbulw9mc4",
+  "widgetName": "Image1"
+}
